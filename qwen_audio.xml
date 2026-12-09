@@ -1,0 +1,22 @@
+<configuration name="qwen_audio.conf" description="mod_qwen_audio configuration">
+    <settings>
+        <!-- 说明: 本模块为 APP 方式启动, 模型业务参数(voice/instructions/modalities/max_history_turns/
+             speech_rate/vad_*/enable_search 等)不在 xml 配置,
+             由 fs originate 执行 start_qwen_audio 时以 key=value|key=value 明文传入。
+             xml 保留连接级配置、推送地址与内置工具集 tools_json。 -->
+        <!-- Function Calling 内置工具集 (很少变动, 呼叫命令不再传 tools_json;
+             值用单引号包裹以保留 JSON 双引号; 呼叫命令传 tools_json 仍可按次覆盖, 传 [] 禁用工具) -->
+        <param name='tools_json' value='[]'/>
+        <!-- 阿里云百炼 API Key (DASHSCOPE_API_KEY), 固定写死在此处, originate 不传 -->
+        <param name="api_key" value=""/>
+        <!-- realtime 连接: wss://{workspace_id}.{region}.maas.aliyuncs.com/api-ws/v1/realtime?model={model} -->
+        <param name="workspace_id" value=""/>
+        <param name="region" value="cn-beijing"/>
+        <param name="model" value="qwen-audio-3.1-realtime-flash"/>
+        <!-- 也可直接配完整地址, 配置后优先于上面三项拼接
+        <param name="ws_url" value="wss://xxx.cn-beijing.maas.aliyuncs.com/api-ws/v1/realtime?model=qwen-audio-3.1-realtime-plus"/>
+        -->
+        <!-- 识别结果/Function Calling 事件推送接口 -->
+        <param name="pushUrl" value=""/>
+    </settings>
+</configuration>
