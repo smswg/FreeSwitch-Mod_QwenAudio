@@ -17,7 +17,9 @@ mod_qwen_audio.so是模块主程序，该模块需要授权，授权价格3K，�
 
 ## `Mod_QwenAudio模块使用教程`
 1.首先下载mod_qwen_audio.so文件到FreeSwitch运行目录,正常目录是/usr/local/freeswitch/mod/。
+
 2.复制qwen_audio.xml文件到/usr/local/freeswitch/conf/autoload_configs/目录下，并修改相关参数。
+
 3.修改/usr/local/freeswitch/conf/autoload_configs/modules.conf.xml 
 ```
 增加一行<load module="mod_qwen_audio"/>,重启fs系统生效模块。
