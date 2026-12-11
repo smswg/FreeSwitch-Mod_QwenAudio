@@ -4,6 +4,8 @@
 
 mod_qwen_audio.so是模块主程序，该模块需要授权，授权价格3K，模块一次性永久授权，包售后，可开发票。如有其他定制化模块需求，请加微信或进入https://www.callwg.com/ 了解更多详情。
 
+
+
 **如果您需要神经网络算法实现检测振铃音的无需ASR大模型，可以访问https://github.com/smswg/FreeSwitch-Mod_CheckPhone 来这个仓库看一下,或加客服了解。**
 
 ![](https://www.callwg.com/templets/callgw/images/ma.png)
@@ -16,9 +18,10 @@ mod_qwen_audio.so是模块主程序，该模块需要授权，授权价格3K，�
 ## `Mod_QwenAudio模块使用教程`
 1.首先下载mod_qwen_audio.so文件到FreeSwitch运行目录,正常目录是/usr/local/freeswitch/mod/。
 2.复制qwen_audio.xml文件到/usr/local/freeswitch/conf/autoload_configs/目录下，并修改相关参数。
-
 3.修改/usr/local/freeswitch/conf/autoload_configs/modules.conf.xml 
+```
 增加一行<load module="mod_qwen_audio"/>,重启fs系统生效模块。
+```
 
 4.模块使用命令如下:
 
